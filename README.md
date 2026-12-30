@@ -1,4 +1,6 @@
-# Hikaru no Go | 棋魂 PS1 简体中文补丁
+# Hikaru no Go – Insei Choujou Kessen (PS1) | 棋魂 ～院生顶上决战～ 简体中文补丁
+
+**ヒカルの碁 ～院生頂上決戦～ · Simplified Chinese translation patch**
 
 **Phase 3.2 · SLPM-87199 · Unofficial test patch / 非官方测试版**
 
